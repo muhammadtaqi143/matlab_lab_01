@@ -1,0 +1,12 @@
+x=0:0.1:2*pi;
+y=(sin(2*x)).*cos(x);
+subplot(1,2,1);
+stem(x,y);
+grid
+xlabel('t');
+ylabel('sin2xcosx');
+subplot(1,2,2);
+stairs(x,y);
+grid
+xlabel('t');
+ylabel('sin2xcosx');
